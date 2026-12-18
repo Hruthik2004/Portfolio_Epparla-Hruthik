@@ -1,4 +1,4 @@
-import { ArrowRight, Download, ExternalLink, MapPin, Github, Mail, Phone, MessageCircle, Linkedin } from 'lucide-react';
+import { ArrowRight, FileText, ExternalLink, MapPin, Github, Mail, Phone, MessageCircle, Linkedin } from 'lucide-react';
 import Nav from '@/components/Nav';
 import NeuralCanvas from '@/components/NeuralCanvas';
 import HeroPhoto from '@/components/HeroPhoto';
@@ -27,7 +27,7 @@ export default function Home() {
               </p>
               <div className="cta">
                 <a href="#projects" className="btn primary">Explore my work <ArrowRight size={18} /></a>
-                <a href={person.resume} download className="btn ghost"><Download size={18} /> Download resume</a>
+                <a href={person.resume} target="_blank" rel="noopener noreferrer" className="btn lux"><FileText size={18} /> View my resume</a>
                 <a href="#contact" className="btn ghost">Get in touch</a>
               </div>
               <Social />
@@ -144,7 +144,7 @@ export default function Home() {
               </ul>
               <div className="cta">
                 <a className="btn primary" href={person.mailto}><Mail size={18} /> Email me</a>
-                <a className="btn ghost" href={person.resume} download><Download size={18} /> Download resume</a>
+                <a className="btn lux" href={person.resume} target="_blank" rel="noopener noreferrer"><FileText size={18} /> View my resume</a>
               </div>
             </div>
             <ContactForm />
@@ -159,7 +159,7 @@ export default function Home() {
             <p>{person.role}, {person.company}</p>
             <p>{person.location}</p>
           </div>
-          <nav aria-label="Footer"><a href="#top">Home</a>{nav.map((n) => <a key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}<a href={person.resume} download>Resume</a></nav>
+          <nav aria-label="Footer"><a href="#top">Home</a>{nav.map((n) => <a key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}<a href={person.resume} target="_blank" rel="noopener noreferrer">Resume</a></nav>
           <Social size={18} />
         </div>
         <p className="copy">© {new Date().getFullYear()} {person.name}</p>

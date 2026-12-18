@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { Download, Menu, X } from 'lucide-react';
-import { nav, person } from '@/lib/data';
+import { Menu, X } from 'lucide-react';
+import { nav } from '@/lib/data';
 
 export default function Nav() {
   const [active, setActive] = useState('');
@@ -31,9 +31,7 @@ export default function Nav() {
           {nav.map((n) => (
             <a key={n} href={`#${n.toLowerCase()}`} className={active === n.toLowerCase() ? 'on' : ''} onClick={() => setOpen(false)}>{n}</a>
           ))}
-          <a href={person.resume} download className="btn small primary mobile-only"><Download size={16} /> Download resume</a>
         </nav>
-        <a href={person.resume} download className="btn small primary desktop-only"><Download size={16} /> Resume</a>
         <button className="burger" onClick={() => setOpen(!open)} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>

@@ -4,7 +4,7 @@ Next.js 14 (App Router) + React 18. Deploys to Vercel with no extra configuratio
 
 ## Before you deploy (2 minutes)
 1. **Add your resume.** Copy your PDF into `public/` and name it exactly
-   `Epparla_Hruthik_AI_ML_Engineer_Resume.pdf`. Until then the Download resume buttons return a 404.
+   `Epparla_Hruthik_AI_ML_Engineer_Resume.pdf`. Your resume is already included. To update it later, replace that file. It opens in a new browser tab, where visitors can also download it.
 2. **(Optional) Real contact-form delivery.** Create a free form at formspree.io, then set
    `NEXT_PUBLIC_FORMSPREE_ID` (see `.env.example`) in Vercel > Project > Settings > Environment Variables.
    Without it, the form opens the visitor's email app with the message filled in.
